@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<style>
+    #hero {
+        background: url('./images/tailwind.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+</style>
+
+<body class="overflow-x-hidden  ">
+    <header
+        class="z-5 fixed w-full bg top-0  h-15 flex justify-end  items-end text-center  px-3 md:px-10">
+             
+            <div class="flex gap-5 items-center bg-black px-5 py-2"> <span class="text-[#7AC64D] 
+                hover:text-[#ffffff] transition text-xl font-bold ">Menu</span><i class="ri-menu-line text-3xl text-white "></i>
+            </div>
+    </header>
+    <main>
+        <section id="hero">
+<div class="nav-logo">
+            <img class="h-9 md:h-12 w-20 md:w-25 ml-2 md:ml-5 pt-4" src="images/glint-logo.webp " alt="">
+        </div> 
+            <div class="hero-text absolute bottom-40 md:bottom-20 lg:bottom-30  left-7 lg:left-20 leading-2">
+                <h1 class="text-black text-xl lg:text-3xl">Welcome to Glint</h1>
+                <h1 class="text-white text-2xl sm:text-5xl md:text-5xl lg:text-6xl md:py-10">We are a creative group<br>
+                    of people who design<br>
+                    influential brands and<br>
+                    digital experiences.</h1>
+            </div>
+            <div class="hero-button flex  ">
+                <button
+                    class=" absolute bottom-10 left-5 lg:left-20  text-white md:mt-20 sm:mt-10lg:mt-10  border-2 border-white  px-[10px] py-[5px] text-center text-xl lg:text-2xl">start
+                    a project</button>
+                <button
+                    class=" absolute bottom-10 left-1 lg:left-20  text-white  mt-6 ml-50 border-2 border-white px-[10px] py-[5px] text-center   text-xl md:text-2xl lg:text-2xl whitespace-nowrap ">more
+                    about us</button>
+            </div>
+            <div class="hero-icon  absolute bottom-30 md:bottom-25  lg:bottom-30 right-5 lg:right-10 ">
+                <ul class=" flex gap-4 flex-col  text-3xl">
+                    <li>
+                        <i class="ri-facebook-circle-line text-white"></i>
+                    </li>
+                    <li>
+                        <i class="ri-instagram-line text-white"></i>
+                    </li>
+                    <li>
+                        <i class="ri-facebook-circle-line text-white "></i>
+                    </li>
+                    <li>
+                        <i class="ri-facebook-circle-line text-white"></i>
+                    </li>
+                    <li>
+                        <i class="ri-facebook-circle-line text-white"></i>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="clients">
+            <div
+                class="client-text h-[200vh] md:h-[140vh]  bg-[#39B54A]  flex justify-center flex-col items-center">
+                <h1 class="text-2xl lg:text-3xl font-bold ">Hello There</h1>
+                <h1 class="text-4xl md:text-5xl md:5xl lg:text-7xl  text-white border-b border-b-1 lg:pb-10 pb-5">We Are
+                    Glint
+                </h1>
+                <h1
+                    class="px-[5vw] pt-10  md:px-[9vw] lg:px-[15vw] py-[1vw]  text-center font-normal  text-2xl lg:text-3xl leading-6 md:leading-7 lg:leading-10">
+                    Lorem ipsum
+                    dolor sit amet,
+                    consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+                    non proident, sunt in culpa qui officia deserunt.
+                </h1>
+                <div class="client-text2 flex flex-wrap justify-evenly text-center mt-20 ">
+                    <div class="1">
+                        <div class="number mx-12">
+                            <h1 class="text-8xl text-white font-bold">123</h1>
+                            <h1 class="text-2xl pt-3">Awards Received</h1>
+                        </div>
+                    </div>
+                    <div class="2">
+                        <div class="number mx-12">
+                            <h1 class="text-8xl text-white font-bold">1505</h1>
+                            <h1 class="text-2xl pt-3">Cups and cofee</h1>
+                        </div>
+                    </div>
+                    <div class="3">
+                        <div class="number mx-12">
+                            <h1 class="text-8xl text-white font-bold">102</h1>
+                            <h1 class="text-2xl pt-3">Projects Completed</h1>
+                        </div>
+                    </div>
+                    <div class="4">
+                        <div class="number mx-12">
+                            <h1 class="text-8xl  text-white font-bold">153</h1>
+                            <h1 class="text-2xl pt-3">Happy Clients</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="business">
+            <div class="business-text  flex justify-center flex-col items-center  mt-15 md:mt-10 lg:mt-20  ">
+                <h1 class="text-2xl text-[#39B54A] font-bold ">What We Do</h1>
+                <h1 class="text-4xl  lg:text-5xl text-black border-b border-[#E5E5E5] border-b-1 pb-5 lg:pb-10 text-center font-bold leading-10 md:leading-12 lg:leading-15 
+                ">We’ve got everything you need to <br> launch and grow your business</h1>
+            </div>
+            <div class="business-boxes sm:mt-10 md:15 lg:mt-20 flex flex-wrap mb-20 h-full w-full ">
+                <div
+                    class="box1  sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10 ">
+                    <i class="ri-device-line text-[#39B54A] text-5xl"></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold text-black">Brand Identity</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+                </div>
+                <div
+                    class="box2  sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10">
+                    <i class="ri-git-merge-line text-[#39B54A] text-5xl"></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold  text-black">Illustration</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+
+                </div>
+                <div
+                    class="box3 sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10">
+                    <i class="ri-megaphone-line text-[#39B54A] text-5xl "></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold  text-black">Marketing</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+
+                </div>
+                <div
+                    class="box4  sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10">
+                    <i class="ri-window-line text-[#39B54A] text-5xl"></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold  text-black">Web Design</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+
+                </div>
+                <div
+                    class="box5 sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10">
+                    <i class="ri-inbox-line text-[#39B54A] text-5xl"></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold  text-black">Packaging Design</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+
+                </div>
+                <div
+                    class="box6 sm:h-full sm:w-full lg:h-55 md:h-55 md:w-6/12 lg:h-55 lg:w-6/12 bg-white text-white flex gap-10 px-10 py-10">
+                    <i class="ri-store-2-fill text-[#39B54A] text-5xl"></i>
+                    <div class="box-text">
+                        <h1 class="pb-5 text-3xl font-bold  text-black">Web Development</h1>
+                        <h1 class="text-[#757575] ">Lorem ipsum dolor sit amet consectetur adipisicing elit. At tempora
+                            quia adipisci? Libero
+                            ratione blanditiis tempore. Alias facilis ratione corporis excepturi esse quos consequuntur,
+                            iure in sapiente officia nostrum! Sed?</h1>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="gallery mb-10 lg:mb-20 md:mb-15">
+            <div class="gallery-text bg-black h-screen flex justify-center flex-col items-center mt-20 ">
+                <h1 class="text-2xl text-[#39B54A] font-bold">Recent Works</h1>
+                <h1 class="text-5xl text-white pb-10 text-center font-bold border-b border-[#9c9b9b] leading-[3.5rem]">
+                    We love what we do, check out <br> some of our latest works
+                </h1>
+            </div>
+            <!-- Gallery -->
+            <div class="gallery-imges mt-[-10rem] grid grid-cols-1 md:grid-cols-2  w-full    ">
+                <!-- Imageg -->
+                <div class="relative overflow-hidden group md:ml-20">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-130 cursor-pointer"
+                        src="images/gallaryimg.webp" alt="img">
+                    <!-- Gradient Overlay -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden group  md:mr-20">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-130 cursor-pointer"
+                        src="images/galleryimg2.webp" alt="img">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden group  md:ml-20">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-130 cursor-pointer"
+                        src="images/gallaryimg3.webp" alt="img">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden group md:mr-20">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-130 cursor-pointer"
+                        src="images/galeryim4.webp" alt="img">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden group md:ml-20">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-130 cursor-pointer"
+                        src="images/galleryimg6.webp" alt="img">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden group md:mr-20 ">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 cursor-pointer"
+                        src="images/galleryimg8.webp" alt="img">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="our-clients">
+            <div
+                class="h-[300vh] md:h-[180vh] bg-[#E6E6E6] flex justify-center flex-col items-center text-center">
+                <h1 class="text-2xl md:text-3xl font-bold text-[#39B54A]">Our Clients</h1>
+                <h1 class=" text-3xl lg:text-6xl font-semibold pb-10">Glint has been honored to partner <br> up with
+                    these clients</h1>
+                <div class="logo">
+                    <ul class="flex justify-center items-center flex-wrap
+                     md:flex-wrap sm:flex-wrap lg:py-20 ">
+                        <li>
+                            <img class="h-50 w-50 object-cover" src="images/logo-1.webp" alt="image">
+                        </li>
+                        <li>
+                            <img class="h-50 w-50 object-cover" src="images/logo-2.webp" alt="image">
+                        </li>
+                        <li>
+                            <img class="h-50 w-50 object-cover" src="images/logo-3.webp" alt="image">
+                        </li>
+                        <li>
+                            <img class="h-50 w-50 object-cover" src="images/logo-4.webp" alt="image">
+                        </li>
+                        <li>
+                            <img class="h-50 w-50 object-cover" src="images/logo-5.webp" alt="image">
+                        </li>
+                        <li>
+                            <img class=" h-50 w-50 object-cover" src="images/logo-6.webp" alt="image">
+                        </li>
+                    </ul>
+                    <p
+                        class=" md:ml-60 lg:ml-100 pt-10 md:w-120 lg:w-100  border-t border-t-[#9a9696] border-t-1 text-[#9f9c9c] ">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus numquam natus, nihil eius qui
+                        id amet iure ipsam consequatur nam magni, soluta fugit! Inventore optio eaque necessitatibus
+                        blanditiis accusamus ut.</p>
+                    <div class="ceo-apple flex justify-center items-center flex-col">
+                        <img class="mt-20 h-20 w-20 rounded-[50%] " src="images/logo-men-img.webp" alt="img-ceo">
+                        <p class="font-bold text-2xl">tim cook</p>
+                        <p class="text-xl  text-[#9f9c9c] ">Ceo apple</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="  bg-[#111111] py-10 md:py-20">
+        <div class="footer-text flex flex-col md:flex-row  justify-center items-center gap-20 md:gap-30 px-12 md:px-10">
+        <div class="foot-panel1">
+            <h1 class="text-[#36A443] font-bold text-4xl py-5">Glint.</h1>
+            <p class="text-[#827f7f] md:w-100">Proin eget tortor risus. Mauris blandit aliquet elit, eget tincidunt nibh
+                pulvinar a. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Mauris blandit
+                aliquet elit, eget tincidunt nibh pulvinar a. Nulla porttitor accumsan tincidunt. Nulla porttitor
+                accumsan tincidunt. Quaerat voluptas autem necessitatibus vitae aut</p>
+        </div>
+        <div class="foot-panel2">
+            <h1 class="text-white text-2xl pb-3">Get Notified</h1>
+            <p class="text-[#827f7f]  md:pr-30  md:pb-5">Quia quo qui sed odit. Quaerat voluptas autem necessitatibus vitae aut
+                non alias sed quia. Ut itaque enim optio ut excepturi deserunt iusto porro.</p>
+            <form class="flex flex-col md:flex-row justify-center md:justify-start items-center md:items-start my-10 md:my-1" action="">
+                <div class=" relative  inline-block">
+                    <i class="ri-mail-line text-white text-2xl absolute top-4 md:top-2 ml-5 md:ml-2"></i>
+                    <input type="text" placeholder=" Email Address "
+                        class=" text-white text-center md:text-left bg-[#0F0F0F] px-16 md:px-10 py-5 md:py-3 outline-none ">
+                </div>
+                <input class="text-white text-base bg-[#39B54A] hover:bg-[#18dc32] transition py-4 md:py-3 px-28 md:px-5 tracking-wide uppercase font-semibold"
+                    type="button" value="Subscribe">
+            </form>
+        </div>
+        </div>
+        <div class="text-white text-center mt-10">&copy;Copyright Glint 2022 Site Template by Colorlib</div>
+    </footer>
+</body>
+
+</html>
